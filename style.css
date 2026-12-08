@@ -1,0 +1,111 @@
+body {
+    margin: 0;
+    font-family: Georgia, serif;
+    background-color: #f5e6e9;
+}
+
+header {
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background-color: #742f45;
+    color: white;
+}
+
+nav a {
+    color: white;
+    margin-right: 20px;
+    text-decoration: none;
+    padding: 8px;
+}
+
+/* Активна сторінка */
+nav a.active {
+    color: #ffd6df;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+nav a:hover {
+    color: #ffd6df;
+}
+
+.cards {
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+    flex-wrap: wrap;
+    padding: 30px;
+}
+
+.card {
+    width: 200px;
+    padding: 20px;
+    background-color: #fff8fa;
+    border: 2px solid #a34f68;
+    border-radius: 15px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.card h3 {
+    color: #742f45;
+}
+
+.page-title {
+    color: #742f45;
+    text-align: center;
+    padding-top: 20px;
+}
+
+.intro {
+    text-align: center;
+    padding: 10px 25px;
+    line-height: 1.6;
+}
+
+footer {
+    padding: 15px;
+    background-color: #a34f68;
+    color: white;
+    text-align: center;
+}
+
+/* ПЛАНШЕТ */
+@media (max-width: 900px) {
+    .cards {
+        flex-wrap: wrap;
+    }
+
+    .card {
+        width: 45%;
+    }
+}
+
+/* ТЕЛЕФОН */
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    header h2 {
+        font-size: 20px;
+    }
+
+    nav a {
+        margin: 5px;
+    }
+
+    .cards {
+        flex-direction: column;
+        padding: 15px;
+    }
+
+    .card {
+        width: 100%;
+        background-color: #fce4ec;
+    }
+}
